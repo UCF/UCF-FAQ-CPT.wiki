@@ -14,8 +14,10 @@
   * topic - custom taxonomy
   * topic_element - HTML tag surrounding the topic. Default H2.
   * topic_class - CSS class added to the topic tag. Default h4.
-  * question_element - HTML tag surrounding the topic. Default H3.
-  * question_class - CSS class added to the topic tag. Default h6.
+  * question_element - HTML tag surrounding the question. Default H3.
+  * question_class - CSS class added to the question tag. Default h6.
+  * related_element - HTML tag surrounding the related FAQ title. Default H3.
+  * related_class - CSS class added to the related FAQ title. Default h4.
   * show - If checked the answers will be visible and not collapsed.
   * tags - If tags are included questions with the same tag will show up as related questions.
   * order_by_sort_meta - Option to sort by metadata rather than by title.
