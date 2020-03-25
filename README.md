@@ -82,7 +82,7 @@ Lists FAQs, filtered by provided options and grouped by Topic (optional).
         </tr>
         <tr>
             <td>show</td>
-            <td>If set to `true`, the FAQ answers will be visible and not collapsed by default.</td>
+            <td>If set to <code>true</code>, the FAQ answers will be visible and not collapsed by default.</td>
             <td>(empty; answers are hidden)</td>
         </tr>
         <tr>
@@ -100,7 +100,7 @@ Lists FAQs, filtered by provided options and grouped by Topic (optional).
         </tr>
         <tr>
             <td>order_by_sort_meta</td>
-            <td>If set to `true`, FAQs will be ordered by their "FAQ Question Sort Order" meta value, ascending, then by title ascending.  If set to `false`, no orderby rule will be applied to the results.</td>
+            <td>If set to <code>true</code>, FAQs will be ordered by their "FAQ Question Sort Order" meta value, ascending, then by title ascending.  If set to <code>false</code>, no orderby rule will be applied to the results.</td>
             <td><code>true</code></td>
         </tr>
         <tr>
